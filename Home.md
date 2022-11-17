@@ -23,22 +23,33 @@ devtools::install_github("furlan-lab/viewmastR")
 ```
 ml ArrayFire/3.8.1_Linux_x86_64_CUDA-11
 ml R/4.2.0-foss-2021b
-
+ml HarfBuzz/2.8.2-GCCcore-11.2.0
+ml FriBidi/1.0.10-GCCcore-11.2.0
+cd ~/dev
+git clone https://github.com/daqana/rcpparrayfire.git
+export AF_PATH=/app/software/ArrayFire/3.8.1
+R CMD INSTALL rcpparrayfire/ --configure-args="--with-arrayfire=/app/software/ArrayFire/3.8.1"
 R
-```
-3) Download rcpparrayfire and viewmastR (same as above)
-```
-
-if (!requireNamespace("devtools", quietly = TRUE)) install.packages("devtools")
-
-if (!requireNamespace("BiocManager", quietly = TRUE)) install.packages("BiocManager")
-
-
-devtools::install_github("daqana/rcpparrayfire")
+dyn.load('/app/software/ArrayFire/3.8.1/lib64/libaf.so.3')
+library(RcppArrayFire)
+library(devtools)
+if (!requireNamespace("BiocManager", quietly = TRUE))
+install.packages("BiocManager")
+BiocManager::install(version = "3.15", lib="/home/sfurlan/R/x86_64-pc-linux-gnu-library/4.2")
+BiocManager::install(c('BiocGenerics', 'DelayedArray', 'DelayedMatrixStats',
+                       'limma', 'lme4', 'S4Vectors', 'SingleCellExperiment',
+                       'SummarizedExperiment', 'batchelor', 'Matrix.utils',
+                       'HDF5Array', 'terra'))
+BiocManager::install('leidenbase')
+BiocManager::install('spdep')
+BiocManager::install('ggrastr')
+devtools::install_github('cole-trapnell-lab/monocle3', ref="develop")
+install.packages('remotes')
+remotes::install_github(repo = 'satijalab/seurat', ref = 'develop')
+BiocManager::install('biomaRt', force = T)
 devtools::install_github("furlan-lab/viewmastR")
-
 ```
-4) Loading viewmaster in **rstudio-server**:
+3) Loading viewmaster in **rstudio-server**:
 * Set up libraries / root directories as usual first
 ```
 #version 11 cuda
