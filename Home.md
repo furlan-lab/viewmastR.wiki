@@ -25,6 +25,7 @@ ml ArrayFire/3.8.1_Linux_x86_64_CUDA-11
 ml R/4.2.0-foss-2021b
 ml HarfBuzz/2.8.2-GCCcore-11.2.0
 ml FriBidi/1.0.10-GCCcore-11.2.0
+##cloning rcpp into dev folder, you could cd into another folder
 cd ~/dev
 git clone https://github.com/daqana/rcpparrayfire.git
 export AF_PATH=/app/software/ArrayFire/3.8.1
