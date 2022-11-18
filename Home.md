@@ -15,7 +15,7 @@ devtools::install_github("furlan-lab/viewmastR")
 
 ```
 
-## Installation on Linux (more relevant for Fred Hutch users)
+## Installation on the cluster (more relevant for Fred Hutch users)
 
 1) ssh into rhino
 
