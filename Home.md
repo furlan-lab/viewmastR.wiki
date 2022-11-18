@@ -50,7 +50,7 @@ remotes::install_github(repo = 'satijalab/seurat', ref = 'develop')
 BiocManager::install('biomaRt', force = T)
 devtools::install_github("furlan-lab/viewmastR")
 ```
-3) Loading viewmaster in **rstudio-server**:
+3) Loading viewmastR in **rstudio-server**:
 * Set up libraries / root directories as usual first
 ```
 #version 11 cuda
