@@ -2,7 +2,13 @@
 
 1) Download ArrayFire: https://arrayfire.com/binaries/
 
-2) Install in R
+2) If you're having trouble, it's probably due to your security settings
+
+* Go to settings/security & privacy/general (Mac)
+* Click the lock to make changes
+* Click open anyway to allow ArrayFire to download
+
+3) Install in R
 ```
 
 if (!requireNamespace("devtools", quietly = TRUE)) install.packages("devtools")
