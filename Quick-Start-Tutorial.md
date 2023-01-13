@@ -24,7 +24,7 @@ vg<-common_variant_genes(mpal, hca, top_n = 5000)
 **4)**
 Use softmax regression for viewmaster. We will use the Greenleaf lab's healthy bone marrow object as as reference and transfer labels to test object
 ```{r}
-view<-viewmaster(ref_cds  = mpal, query_cds = hca, ref_celldata_col = "BioClassification", selected_genes = vg, verbose=T, FUNC = "softmax_regression", tf_idf = F)
+view<-viewmastR(ref_cds  = mpal, query_cds = hca, ref_celldata_col = "BioClassification", selected_genes = vg, verbose=T, FUNC = "softmax_regression", tf_idf = F)
 
 plot_cells(view, color_cells_by = "smr_celltype", label_cell_groups = F)+scale_color_manual(values = sfc(11))
 ```
