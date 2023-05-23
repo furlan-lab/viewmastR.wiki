@@ -49,7 +49,7 @@ install.packages("BiocManager")
 
 ##replace /home/user with your Fred Hutch username!!!!!!
 
-BiocManager::install(version = "3.15", lib="/home/USERNAME/R/x86_64-pc-linux-gnu-library/4.2")
+#BiocManager::install(version = "3.15", lib="/home/USERNAME/R/x86_64-pc-linux-gnu-library/4.2")
 BiocManager::install(c('BiocGenerics', 'DelayedArray', 'DelayedMatrixStats',
                        'limma', 'lme4', 'S4Vectors', 'SingleCellExperiment',
                        'SummarizedExperiment', 'batchelor', 'Matrix.utils',
