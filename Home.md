@@ -21,11 +21,11 @@ devtools::install_github("furlan-lab/viewmastR")
 
 ```
 
-## Installation on the cluster (more relevant for Fred Hutch users)
+# Installation on the cluster (more relevant for Fred Hutch users)
 
-1) ssh into rhino
+## 1) ssh into rhino
 
-2) Load modules and R environment in **terminal**
+## 2) Load modules and R environment in **terminal**
 ```
 ml ArrayFire/3.8.1_Linux_x86_64_CUDA-11
 ml R/4.2.0-foss-2021b
@@ -63,7 +63,7 @@ remotes::install_github(repo = 'satijalab/seurat', ref = 'develop')
 BiocManager::install('biomaRt', force = T)
 devtools::install_github("furlan-lab/viewmastR")
 ```
-3) Loading viewmastR in **rstudio-server**:
+## 3) Loading viewmastR in **rstudio-server**:
 * Set up libraries / root directories as usual first
 ```
 #version 11 cuda
